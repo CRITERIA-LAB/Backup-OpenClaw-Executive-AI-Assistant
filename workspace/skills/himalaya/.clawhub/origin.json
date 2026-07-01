@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "himalaya",
+  "ownerHandle": "lamelas",
+  "installedVersion": "1.0.0",
+  "installedAt": 1782926416622,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "e84198feda8f496d9628354c0c5d9d241455a2ab1d6e9bdd58a499ba3cb0d68d",
+    "integrity": "sha256-6EGY/tqPSW2WKDVMDF2dJBRVoqsdbpvdWKSZujyw1o0="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "2265054da976a3d9ec3d55b66888233cb39509ea4703abed8066382e5b4fc14f"
+  }
+}

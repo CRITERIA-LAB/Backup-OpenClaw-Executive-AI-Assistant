@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "gog",
+  "ownerHandle": "steipete",
+  "installedVersion": "1.0.0",
+  "installedAt": 1782926438385,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "21719bc59ef83dbe37070d2bb67c6ec9338297536ec418d21571050a1b02b2c0",
+    "integrity": "sha256-IXGbxZ74Pb43Bw0rtnxuyTOCl1NuxBjSFXEFChsCssA="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "00c1af6cde01299753439088916cb6e245ce00e1672b8cd4305a66d7eac2abad"
+  }
+}

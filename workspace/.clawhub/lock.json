@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "skills": {
+    "himalaya": {
+      "version": "1.0.0",
+      "installedAt": 1782926416622,
+      "registry": "https://clawhub.ai",
+      "ownerHandle": "lamelas",
+      "artifact": {
+        "kind": "archive",
+        "sha256": "e84198feda8f496d9628354c0c5d9d241455a2ab1d6e9bdd58a499ba3cb0d68d",
+        "integrity": "sha256-6EGY/tqPSW2WKDVMDF2dJBRVoqsdbpvdWKSZujyw1o0="
+      },
+      "skillFile": {
+        "path": "SKILL.md",
+        "sha256": "2265054da976a3d9ec3d55b66888233cb39509ea4703abed8066382e5b4fc14f"
+      },
+      "verification": {
+        "schema": "clawhub.skill.verify.v1",
+        "ok": true,
+        "decision": "pass",
+        "reasons": [],
+        "card": {
+          "available": true,
+          "path": "skill-card.md",
+          "url": "https://wry-manatee-359.convex.site/api/v1/skills/himalaya/card?ownerHandle=lamelas&version=1.0.0",
+          "sha256": "2a4fb0b3c9a4d46d58b3f050f79b7d6ad20fc82e724e35939cd21e38d902b51a",
+          "size": 2195,
+          "contentType": "text/markdown; charset=utf-8"
+        },
+        "artifact": {
+          "sourceFingerprint": "d73e55161dd598dc381d69c24005ebeb937d8b153785b44c4597a8251baaa524",
+          "bundleFingerprints": [
+            "8d31aa638e13ba8cbd96e0b142413bbf2eba273fe222c112e58899ce4205dbf6"
+          ],
+          "files": [
+            {
+              "path": "SKILL.md",
+              "size": 4405,
+              "sha256": "2265054da976a3d9ec3d55b66888233cb39509ea4703abed8066382e5b4fc14f",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "references/configuration.md",
+              "size": 4074,
+              "sha256": "af8ce863062d00f66a7917612757ba474aa0c96b4d7f2c2ab8876321199b054e",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "references/message-composition.md",
+              "size": 3782,
+              "sha256": "ac84822e20489d4b2cef5e0edcee48e1c033707dedb265db0e2a59c8549c9c2a",
+              "contentType": "text/markdown"
+            }
+          ]
+        },
+        "provenance": {
+          "source": "unavailable",
+          "reason": "No server-resolved GitHub import provenance is stored for this version."
+        },
+        "security": {
+          "status": "clean",
+          "passed": true,
+          "rawStatus": "clean",
+          "verdict": "benign",
+          "confidence": "high",
+          "summary": "This is a straightforward email CLI skill, but it can access and change a configured mailbox, so users should configure credentials carefully and approve sensitive email actions.",
+          "model": "gpt-5.5",
+          "checkedAt": 1779913227848,
+          "signals": {
+            "staticScan": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "reasonCodes": [],
+              "summary": "No suspicious patterns detected.",
+              "engineVersion": "v2.4.5",
+              "checkedAt": 1777524887631
+            },
+            "virusTotal": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "verdict": "benign",
+              "analysis": "Type: OpenClaw Skill\nName: himalaya\nVersion: 1.0.0\n\nThe OpenClaw AgentSkills bundle provides instructions and configuration examples for using the 'himalaya' CLI email client. All commands and configurations are directly related to the stated purpose of managing emails. The skill explicitly recommends secure password handling via password managers (e.g., 'pass') or system keyrings, and warns against storing raw passwords. File system and network access are inherent to an email client's functionality (e.g., attaching files, downloading attachments, connecting to IMAP/SMTP servers). There is no evidence of malicious intent, data exfiltration, unauthorized execution, persistence mechanisms, or prompt injection attempts against the agent beyond the scope of using the 'himalaya' tool.",
+              "source": "palm",
+              "scanner": "code_insight",
+              "engineStats": {
+                "harmless": 0,
+                "malicious": 0,
+                "suspicious": 0,
+                "undetected": 63
+              },
+              "checkedAt": 1779159689461
+            },
+            "skillSpector": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "score": 10,
+              "severity": "LOW",
+              "recommendation": "SAFE",
+              "issueCount": 1,
+              "scannerVersion": "2.0.0",
+              "summary": null,
+              "error": null,
+              "checkedAt": 1779913177921
+            },
+            "dependencyRegistry": null
+          }
+        },
+        "signature": {
+          "status": "unsigned"
+        }
+      }
+    },
+    "gog": {
+      "version": "1.0.0",
+      "installedAt": 1782926438385,
+      "registry": "https://clawhub.ai",
+      "ownerHandle": "steipete",
+      "artifact": {
+        "kind": "archive",
+        "sha256": "21719bc59ef83dbe37070d2bb67c6ec9338297536ec418d21571050a1b02b2c0",
+        "integrity": "sha256-IXGbxZ74Pb43Bw0rtnxuyTOCl1NuxBjSFXEFChsCssA="
+      },
+      "skillFile": {
+        "path": "SKILL.md",
+        "sha256": "00c1af6cde01299753439088916cb6e245ce00e1672b8cd4305a66d7eac2abad"
+      },
+      "verification": {
+        "schema": "clawhub.skill.verify.v1",
+        "ok": true,
+        "decision": "pass",
+        "reasons": [],
+        "card": {
+          "available": true,
+          "path": "skill-card.md",
+          "url": "https://wry-manatee-359.convex.site/api/v1/skills/gog/card?ownerHandle=steipete&version=1.0.0",
+          "sha256": "d8efdc06e7fb3762f9706b5fdf77a612ad42a9501db172d65d146c0da04edcb7",
+          "size": 1908,
+          "contentType": "text/markdown; charset=utf-8"
+        },
+        "artifact": {
+          "sourceFingerprint": null,
+          "bundleFingerprints": [
+            "b92dbc44a96a2768072f2f98da1e5fb99de6fd50ef7308e7f56d290f6bf6d07e"
+          ],
+          "files": [
+            {
+              "path": "SKILL.md",
+              "size": 1748,
+              "sha256": "00c1af6cde01299753439088916cb6e245ce00e1672b8cd4305a66d7eac2abad",
+              "contentType": "text/markdown"
+            }
+          ]
+        },
+        "provenance": {
+          "source": "unavailable",
+          "reason": "No server-resolved GitHub import provenance is stored for this version."
+        },
+        "security": {
+          "status": "clean",
+          "passed": true,
+          "rawStatus": "clean",
+          "verdict": "benign",
+          "confidence": "high",
+          "summary": "This skill is a straightforward guide for using the gog Google Workspace CLI, but users should handle OAuth credentials and Google account data carefully.",
+          "model": "gpt-5.5",
+          "checkedAt": 1779909650663,
+          "signals": {
+            "staticScan": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "reasonCodes": [],
+              "summary": "No suspicious patterns detected.",
+              "engineVersion": "v2.4.5",
+              "checkedAt": 1777524883135
+            },
+            "virusTotal": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "verdict": "benign",
+              "analysis": "Type: OpenClaw Skill\nName: gog\nVersion: 1.0.0\n\nThe skill bundle describes a Google Workspace CLI tool (`gog`) and provides standard instructions for its installation via `brew` and usage. All commands and descriptions are aligned with the stated purpose of interacting with Google services. There is no evidence of prompt injection against the agent, data exfiltration, malicious execution, or other harmful behaviors in `SKILL.md` or `_meta.json`.",
+              "source": "palm",
+              "scanner": "code_insight",
+              "engineStats": {
+                "harmless": 0,
+                "malicious": 0,
+                "suspicious": 0,
+                "undetected": 63
+              },
+              "checkedAt": 1779159613206
+            },
+            "skillSpector": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "score": 10,
+              "severity": "LOW",
+              "recommendation": "SAFE",
+              "issueCount": 1,
+              "scannerVersion": "2.0.0",
+              "summary": null,
+              "error": null,
+              "checkedAt": 1779909615910
+            },
+            "dependencyRegistry": null
+          }
+        },
+        "signature": {
+          "status": "unsigned"
+        }
+      }
+    }
+  }
+}
