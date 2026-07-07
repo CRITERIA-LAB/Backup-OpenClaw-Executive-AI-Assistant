@@ -1,0 +1,247 @@
+{
+  "topics": [
+    {
+      "name": "Solicitud de autorización de compra",
+      "operational_context": "Hielo Oriental",
+      "keywords": [
+        "autorización de compra",
+        "autorizacion de compra",
+        "autorizar compra",
+        "aprobación de compra",
+        "aprobacion de compra",
+        "solicitud de compra",
+        "orden de compra",
+        "compra",
+        "aprobación",
+        "aprobacion"
+      ],
+      "priority": "high"
+    },
+    {
+      "name": "Solicitud de autorización de compra",
+      "operational_context": "Isolcruz",
+      "keywords": [
+        "autorización de compra",
+        "autorizacion de compra",
+        "autorizar compra",
+        "aprobación de compra",
+        "aprobacion de compra",
+        "solicitud de compra",
+        "orden de compra",
+        "compra",
+        "aprobación",
+        "aprobacion"
+      ],
+      "priority": "high"
+    },
+    {
+      "name": "Solicitud de autorización de compra",
+      "operational_context": "Construpanel",
+      "keywords": [
+        "autorización de compra",
+        "autorizacion de compra",
+        "autorizar compra",
+        "aprobación de compra",
+        "aprobacion de compra",
+        "solicitud de compra",
+        "orden de compra",
+        "compra",
+        "aprobación",
+        "aprobacion"
+      ],
+      "priority": "high"
+    },
+    {
+      "name": "Estados financieros mensuales",
+      "operational_context": "Hielo Oriental",
+      "keywords": [
+        "estado financiero",
+        "estados financieros",
+        "estado financiero mensual",
+        "estados financieros mensuales",
+        "balance mensual",
+        "resultados mensuales",
+        "cierre mensual",
+        "reporte financiero",
+        "informe financiero",
+  "estado de resultados",
+  "estado de resultados preliminar",
+  "resultado preliminar",
+  "resultados preliminares",
+  "ingresos por ventas",
+  "costo de ventas",
+  "utilidad bruta",
+  "utilidad operativa",
+  "utilidad neta",
+  "gastos administrativos",
+  "gastos operativos"
+      ],
+      "priority": "high"
+    },
+    {
+      "name": "Estados financieros mensuales",
+      "operational_context": "Isolcruz",
+      "keywords": [
+        "estado financiero",
+        "estados financieros",
+        "estado financiero mensual",
+        "estados financieros mensuales",
+        "balance mensual",
+        "resultados mensuales",
+        "cierre mensual",
+        "reporte financiero",
+        "informe financiero",
+  "estado de resultados",
+  "estado de resultados preliminar",
+  "resultado preliminar",
+  "resultados preliminares",
+  "ingresos por ventas",
+  "costo de ventas",
+  "utilidad bruta",
+  "utilidad operativa",
+  "utilidad neta",
+  "gastos administrativos",
+  "gastos operativos"
+      ],
+      "priority": "high"
+    },
+    {
+      "name": "Estados financieros mensuales",
+      "operational_context": "Construpanel",
+      "keywords": [
+        "estado financiero",
+        "estados financieros",
+        "estado financiero mensual",
+        "estados financieros mensuales",
+        "balance mensual",
+        "resultados mensuales",
+        "cierre mensual",
+        "reporte financiero",
+        "informe financiero",
+  "estado de resultados",
+  "estado de resultados preliminar",
+  "resultado preliminar",
+  "resultados preliminares",
+  "ingresos por ventas",
+  "costo de ventas",
+  "utilidad bruta",
+  "utilidad operativa",
+  "utilidad neta",
+  "gastos administrativos",
+  "gastos operativos"
+      ],
+      "priority": "high"
+    },
+    {
+      "name": "Cotizaciones y propuestas comerciales",
+      "operational_context": "Hielo Oriental",
+      "keywords": [
+        "cotización",
+        "cotizacion",
+        "propuesta comercial",
+        "presupuesto",
+        "oferta",
+        "precio",
+        "proveedor",
+        "cliente"
+      ],
+      "priority": "medium"
+    },
+    {
+      "name": "Cotizaciones y propuestas comerciales",
+      "operational_context": "Isolcruz",
+      "keywords": [
+        "cotización",
+        "cotizacion",
+        "propuesta comercial",
+        "presupuesto",
+        "oferta",
+        "precio",
+        "proveedor",
+        "cliente"
+      ],
+      "priority": "medium"
+    },
+    {
+      "name": "Cotizaciones y propuestas comerciales",
+      "operational_context": "Construpanel",
+      "keywords": [
+        "cotización",
+        "cotizacion",
+        "propuesta comercial",
+        "presupuesto",
+        "oferta",
+        "precio",
+        "proveedor",
+        "cliente"
+      ],
+      "priority": "medium"
+    },
+    {
+      "name": "Correos que requieren acción o respuesta",
+      "operational_context": "Hielo Oriental",
+      "keywords": [
+        "requiere respuesta",
+        "favor responder",
+        "por favor revisar",
+        "pendiente",
+        "seguimiento",
+        "confirmar",
+        "validar",
+        "aprobar",
+        "urgente"
+      ],
+      "priority": "medium"
+    },
+    {
+      "name": "Correos que requieren acción o respuesta",
+      "operational_context": "Isolcruz",
+      "keywords": [
+        "requiere respuesta",
+        "favor responder",
+        "por favor revisar",
+        "pendiente",
+        "seguimiento",
+        "confirmar",
+        "validar",
+        "aprobar",
+        "urgente"
+      ],
+      "priority": "medium"
+    },
+    {
+      "name": "Correos que requieren acción o respuesta",
+      "operational_context": "Construpanel",
+      "keywords": [
+        "requiere respuesta",
+        "favor responder",
+        "por favor revisar",
+        "pendiente",
+        "seguimiento",
+        "confirmar",
+        "validar",
+        "aprobar",
+        "urgente"
+      ],
+      "priority": "medium"
+    },
+    {
+      "name": "Coordinación corporativa laboral",
+      "operational_context": "Personal laboral/coordinación corporativa",
+      "keywords": [
+        "coordinación corporativa",
+        "coordinacion corporativa",
+        "hielo oriental",
+        "isolcruz",
+        "construpanel",
+        "reunión",
+        "reunion",
+        "seguimiento",
+        "pendiente",
+        "confirmar",
+        "validar"
+      ],
+      "priority": "medium"
+    }
+  ]
+}

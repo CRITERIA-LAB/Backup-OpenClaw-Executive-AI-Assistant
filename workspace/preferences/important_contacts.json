@@ -1,0 +1,10 @@
+{
+  "contacts": [
+    {
+      "name": "Mateo Fernandez",
+      "email": "mateofernandez@criteria-lab.com",
+      "operational_context": "Personal laboral/coordinación corporativa",
+      "priority": "high"
+    }
+  ]
+}

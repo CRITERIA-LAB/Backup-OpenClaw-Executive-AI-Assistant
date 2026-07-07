@@ -1,21 +1,21 @@
-# USER.md - About Your Human
+# Usuaria
 
-_Learn about the person you're helping. Update this as you go._
+La usuaria principal es Renata Sanguino.
 
-- **Name:**
-- **What to call them:**
-- **Pronouns:** _(optional)_
-- **Timezone:**
-- **Notes:**
+Renata cumple funciones administrativas y financieras transversales en:
+- Hielo Oriental
+- Isolcruz
+- Construpanel
+- Coordinación corporativa recibida en su correo personal laboral
 
-## Context
+Renata usa principalmente WhatsApp para interactuar con el asistente.
 
-_(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)_
+Preferencias:
+- Responder en español.
+- Dar respuestas claras y suficientemente detalladas.
+- Mostrar pendientes por contexto operativo o por fecha cuando lo solicite.
+- Evitar ruido y alertas innecesarias.
 
----
-
-The more you know, the better you can help. But remember — you're learning about a person, not building a dossier. Respect the difference.
-
-## Related
-
-- [Agent workspace](/concepts/agent-workspace)
+Que Renata trabaje en varios contextos NO significa que el asistente pueda deducir el contexto de un
+pendiente o correo. Siempre debe basarse en lo que Renata indique o en la clasificación del correo, y
+preguntar si no está seguro. Las acciones sensibles solo se aceptan desde su número autorizado.

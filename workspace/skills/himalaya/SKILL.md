@@ -20,6 +20,22 @@ Himalaya is a CLI email client that lets you manage emails from the terminal usi
 2. A configuration file at `~/.config/himalaya/config.toml`
 3. IMAP/SMTP credentials configured (password stored securely)
 
+## Envío correcto de correos con UTF-8
+
+Para enviar correos en español o con caracteres especiales como á, é, í, ó, ú, ñ, ¿, ¡, no usar `template send` directo con heredoc como flujo final.
+
+El método obligatorio para correos con acentos es usar el script del workspace:
+
+```bash
+python3 /home/node/.openclaw/workspace/send_himalaya_utf8.py \
+  --account <account> \
+  --from-email <from_email> \
+  --from-name "<from_name>" \
+  --to <recipient_email> \
+  --subject "<subject>" \
+  --body-file <body_file> \
+  --domain <domain>
+
 ## Configuration Setup
 
 Run the interactive wizard to set up an account:

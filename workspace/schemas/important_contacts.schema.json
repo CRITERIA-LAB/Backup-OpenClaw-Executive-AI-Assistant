@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "important_contacts.schema.json",
+  "title": "Important Contacts",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contacts"],
+  "properties": {
+    "contacts": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "email",
+          "operational_context",
+          "priority"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "email": {
+            "type": "string",
+            "format": "email",
+            "minLength": 3
+          },
+          "operational_context": {
+            "type": "string",
+            "enum": [
+              "Hielo Oriental",
+              "Isolcruz",
+              "Construpanel",
+              "Personal laboral/coordinación corporativa"
+            ]
+          },
+          "priority": {
+            "type": "string",
+            "enum": ["high", "medium", "low"]
+          }
+        }
+      },
+      "uniqueItems": true
+    }
+  }
+}

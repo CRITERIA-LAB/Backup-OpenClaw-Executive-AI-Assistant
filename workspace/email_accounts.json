@@ -1,25 +1,26 @@
 {
-  "accounts": [
-    {
-      "source_account_id": "hielo_oriental_admin_general",
-      "email_address": "administracion_general@hielooriental.com",
-      "allowed_operational_contexts": ["Hielo Oriental"],
-      "default_context": "Hielo Oriental",
-      "folder_mapping": {"inbox": "INBOX", "sent": "Sent"}
+  "_meta": {
+    "mode": "testing",
+    "nota": "Cuentas de PRUEBA. Estructura estable; para producción cambiar solo email y cli_account, no las llaves."
+  },
+  "accounts": {
+    "hielo_oriental_admin_general": {
+      "email": "prueba.ia.assistant@hielooriental.com",
+      "contexts": ["Hielo Oriental"],
+      "send_tool": "himalaya",
+      "cli_account": "hielo_oriental_test"
     },
-    {
-      "source_account_id": "renata_rrhh_shared",
-      "email_address": "renata_rrhh@isolcruz.com",
-      "allowed_operational_contexts": ["Isolcruz", "Construpanel"],
-      "default_context": null,
-      "folder_mapping": {"inbox": "INBOX", "sent": "Sent"}
+    "renata_rrhh_shared": {
+      "email": "prueba.ia.assistant@isolcruz.com",
+      "contexts": ["Isolcruz", "Construpanel"],
+      "send_tool": "himalaya",
+      "cli_account": "isolcruz_test"
     },
-    {
-      "source_account_id": "renata_personal_work",
-      "email_address": "renata.sanguinom@gmail.com",
-      "allowed_operational_contexts": ["Personal laboral/coordinación corporativa", "Hielo Oriental", "Isolcruz", "Construpanel"],
-      "default_context": "Personal laboral/coordinación corporativa",
-      "folder_mapping": {"inbox": "INBOX", "sent": "SENT"}
+    "renata_personal_work": {
+      "email": "mateo.fersal1203@gmail.com",
+      "contexts": ["Personal laboral/coordinación corporativa"],
+      "send_tool": "gog",
+      "cli_account": "renata_gmail_test"
     }
-  ]
+  }
 }
